@@ -1,0 +1,106 @@
+.div1{
+    background-color: #343C56;
+    width: 900px;
+    height: 600px;
+    border-radius: 40px;
+    padding: 50px;
+   
+}
+.b1{
+color: white;
+background-color: red;
+border-radius: 30px;
+text-align: center;
+padding: 10px 50px;
+font-size: x-small;
+}
+.b2{
+color: white;
+background-color: red;
+border-radius: 30px;
+text-align: center;
+padding: 10px 50px;
+font-size: x-small;
+}
+.b3{
+color: white;
+background-color: red;
+border-radius: 30px;
+text-align: center;
+padding: 10px 50px;
+font-size: x-small;
+}
+.b4{
+color: white;
+background-color: red;
+border-radius: 30px;
+text-align: center;
+padding: 10px 50px;
+font-size: x-small;
+}
+.div2{
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+.div3{
+    display: flex;
+    gap: 220px;
+    justify-content: center;
+    padding: 30px;
+
+}
+.b5{
+    color: white;
+    background-color: black;
+    border-radius: 40px;
+    display: flex;
+    padding: 30px 50px;
+    display: inline;
+    font-size: medium;
+}
+.div4{
+    display: flex;
+    padding: 5px;
+    justify-content: center;
+    
+}
+.div6{
+    background-color: #61FF00;
+    padding: 20px;
+
+}
+.div7{
+    background-color: #61FF00;
+    padding: 20px;
+}
+.div5{
+    background-color: red;
+    padding: 50px;
+    display: flex;
+    gap: 50px;
+    border-radius: 30px;
+    
+}
+.div8{
+     background-color: red;
+    padding: 50px;
+    display: flex;
+    gap: 40px;
+    border-radius: 30px;
+    
+}
+.div9{
+    align-items: center;
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    padding: 20px;
+}
+.b6{
+    font-size: small;
+}
+.b7{
+    font-size: small;
+}
+
